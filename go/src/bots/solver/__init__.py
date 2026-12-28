@@ -1,0 +1,1 @@
+"""Deterministic go bot placeholder."""
