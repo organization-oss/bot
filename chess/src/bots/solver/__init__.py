@@ -1,1 +1,0 @@
-"""Deterministic chess bot placeholder."""

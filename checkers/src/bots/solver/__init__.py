@@ -1,1 +1,0 @@
-"""Deterministic checkers bot placeholder."""
