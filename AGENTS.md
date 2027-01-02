@@ -1,7 +1,7 @@
 # bot contract
 
 Read the shared base contract:
-https://github.com/organization-oss/.github/blob/main/templates/base/AGENTS.md
+https://github.com/organization-oss/.github/blob/main/docs/agents-contract.md
 
 Category rules:
 - Goal: Turn-based ranked matches against a local bot.
